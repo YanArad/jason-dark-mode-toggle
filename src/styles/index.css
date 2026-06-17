@@ -1,0 +1,20 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Global transition for theme changes */
+* {
+  transition: background-color 0.3s ease-in-out, color 0.3s ease-in-out,
+    border-color 0.3s ease-in-out;
+}
+
+/* Ensure minimum contrast ratio of 4.5:1 */
+.dark body {
+  background-color: #1a1a2e; /* Dark grey */
+  color: #e0e0e0; /* Light text - contrast ratio > 7:1 */
+}
+
+body {
+  background-color: #ffffff;
+  color: #1a1a1a; /* Dark text - contrast ratio > 12:1 */
+}
